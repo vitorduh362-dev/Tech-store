@@ -27,7 +27,7 @@ A Tech Store é uma aplicação web fictícia de loja virtual. Ela apresenta qua
 
 
 ## Link publicado
-[INSIRA AQUI O LINK DO GITHUB PAGES]
+https://github.com/vitorduh362-dev/Tech-store.git
 
 ## Inteligência artificial
 - Ferramenta utilizada: ChatGPT.
