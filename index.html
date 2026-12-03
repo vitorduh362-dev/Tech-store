@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tech Store: loja virtual demonstrativa com simulador de compras.">
+  <title>Tech Store | Tecnologia para todos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <header class="topo" id="inicio">
+    <div class="container topo-conteudo">
+      <a class="marca" href="#inicio" aria-label="Tech Store - início">
+        <span class="marca-icone">T</span>
+        <span>Tech<span class="marca-destaque">Store</span></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#pagamentos">Pagamentos</a>
+        <a href="#simulador">Compras</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="btnTema" class="botao botao-secundario" type="button">Tema claro</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="boas-vindas" aria-labelledby="titulo-principal">
+      <div>
+        <p class="sobretitulo">TECNOLOGIA PARA O SEU DIA A DIA</p>
+        <h1 id="titulo-principal">Encontre seu próximo <span>upgrade.</span></h1>
+        <p>Produtos selecionados, preços demonstrativos e uma ferramenta para planejar sua compra.</p>
+        <a class="botao" href="#produtos">Explorar produtos</a>
+      </div>
+      <div class="destaque-visual" aria-hidden="true">
+        <span class="visual-circulo"></span>
+        <span class="visual-texto">TECH<br>FOR<br>EVERYONE</span>
+        <span class="visual-simbolo">✦</span>
+      </div>
+    </section>
+
+    <section class="personalizacao painel" aria-labelledby="titulo-personalizacao">
+      <div>
+        <h2 id="titulo-personalizacao">Bem-vindo à Tech Store!</h2>
+        <p id="saudacao">Personalize sua experiência informando seu nome.</p>
+      </div>
+      <form id="formNome" class="form-nome">
+        <label for="nomeUsuario">Seu nome</label>
+        <input id="nomeUsuario" type="text" maxlength="40" placeholder="Digite seu nome">
+        <button class="botao" type="submit">Cumprimentar</button>
+      </form>
+    </section>
+
+    <div class="layout-principal">
+      <div class="conteudo">
+        <section id="produtos" aria-labelledby="titulo-produtos">
+          <div class="titulo-secao">
+            <div>
+              <p class="sobretitulo">NOSSO CATÁLOGO</p>
+              <h2 id="titulo-produtos">Produtos em destaque</h2>
+            </div>
+            <span class="contador">04 produtos</span>
+          </div>
+          <div class="grade-produtos">
+            <article class="cartao-produto">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85" alt="Fone de ouvido preto sobre fundo claro">
+              <div class="produto-info">
+                <span class="categoria">Áudio</span>
+                <h3>Headphone Pro</h3>
+                <p>Conforto e qualidade de som para sua rotina.</p>
+                <strong>R$ 150,00</strong>
+              </div>
+            </article>
+            <article class="cartao-produto">
+              <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=85" alt="Mouse sem fio preto">
+              <div class="produto-info">
+                <span class="categoria">Acessórios</span>
+                <h3>Mouse Wireless</h3>
+                <p>Precisão e praticidade para trabalhar e estudar.</p>
+                <strong>R$ 80,00</strong>
+              </div>
+            </article>
+            <article class="cartao-produto">
+              <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=85" alt="Teclado de computador">
+              <div class="produto-info">
+                <span class="categoria">Acessórios</span>
+                <h3>Teclado Mecânico</h3>
+                <p>Digitação confortável para longas sessões.</p>
+                <strong>R$ 120,00</strong>
+              </div>
+            </article>
+            <article class="cartao-produto">
+              <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=800&q=85" alt="Webcam para computador">
+              <div class="produto-info">
+                <span class="categoria">Vídeo</span>
+                <h3>Webcam HD</h3>
+                <p>Imagem nítida para reuniões e aulas on-line.</p>
+                <strong>R$ 200,00</strong>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="pagamentos" class="secao-tabela" aria-labelledby="titulo-pagamentos">
+          <p class="sobretitulo">FACILIDADE NA HORA DE PAGAR</p>
+          <h2 id="titulo-pagamentos">Formas de pagamento</h2>
+          <div class="tabela-responsiva">
+            <table>
+              <thead><tr><th>Forma</th><th>Condição</th><th>Observação</th></tr></thead>
+              <tbody>
+                <tr><td>Pix</td><td>5% de desconto</td><td>Desconto aplicado no simulador</td></tr>
+                <tr><td>Débito</td><td>Sem alteração</td><td>Valor integral</td></tr>
+                <tr><td>Crédito</td><td>3% de acréscimo</td><td>Parcelamento demonstrativo</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <aside id="simulador" class="simulador" aria-labelledby="titulo-simulador">
+        <div class="simulador-cabecalho">
+          <p class="sobretitulo">FAÇA UMA SIMULAÇÃO</p>
+          <h2 id="titulo-simulador">Simulador de compra</h2>
+          <p>Preencha os campos para estimar o valor do pedido.</p>
+        </div>
+
+        <form id="formCompra" novalidate>
+          <div class="campo">
+            <label for="produto">Produto</label>
+            <select id="produto">
+              <option value="150">Headphone Pro — R$ 150,00</option>
+              <option value="80">Mouse Wireless — R$ 80,00</option>
+              <option value="120">Teclado Mecânico — R$ 120,00</option>
+              <option value="200">Webcam HD — R$ 200,00</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="quantidade">Quantidade</label>
+            <input id="quantidade" type="number" min="1" max="99" step="1" placeholder="Ex.: 2">
+          </div>
+          <div class="campo">
+            <label for="cupom">Cupom de frete</label>
+            <input id="cupom" type="text" placeholder="Digite FRETE (opcional)">
+          </div>
+          <div class="campo">
+            <label for="entrega">Tipo de entrega</label>
+            <select id="entrega">
+              <option value="normal">Normal</option>
+              <option value="expressa">Expressa</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="pagamento">Forma de pagamento</label>
+            <select id="pagamento">
+              <option value="pix">Pix</option>
+              <option value="debito">Débito</option>
+              <option value="credito">Crédito</option>
+            </select>
+          </div>
+          <button class="botao botao-largo" type="submit">Calcular compra</button>
+          <button class="botao botao-contorno botao-largo" id="btnLimparCompra" type="button">Limpar simulador</button>
+        </form>
+
+        <div id="resultadoCompra" class="resultado" aria-live="polite">
+          <h3>Resumo da compra</h3>
+          <p>O resultado aparecerá aqui após a simulação.</p>
+        </div>
+
+        <section class="parcelamento">
+          <h3>Opções de parcelamento</h3>
+          <p class="texto-auxiliar">Informe um valor para visualizar de 1 a 12 parcelas sem juros.</p>
+          <div class="campo">
+            <label for="valorParcelar">Valor (R$)</label>
+            <input id="valorParcelar" type="number" min="0.01" step="0.01" placeholder="Ex.: 300">
+          </div>
+          <button class="botao botao-largo" id="btnParcelar" type="button">Ver parcelas</button>
+          <div id="resultadoParcelas" class="resultado-menor" aria-live="polite"></div>
+        </section>
+
+        <section class="planejamento">
+          <h3>Planeje sua compra</h3>
+          <p class="texto-auxiliar">Descubra quantos meses você precisa economizar.</p>
+          <div class="campo">
+            <label for="metaCompra">Valor do produto (R$)</label>
+            <input id="metaCompra" type="number" min="0.01" step="0.01" placeholder="Ex.: 500">
+          </div>
+          <div class="campo">
+            <label for="economiaMensal">Economia por mês (R$)</label>
+            <input id="economiaMensal" type="number" min="0.01" step="0.01" placeholder="Ex.: 150">
+          </div>
+          <button class="botao botao-largo" id="btnPlanejar" type="button">Calcular planejamento</button>
+          <div id="resultadoPlanejamento" class="resultado-menor" aria-live="polite"></div>
+        </section>
+      </aside>
+    </div>
+
+    <section id="informacoes" class="informacoes painel">
+      <div>
+        <p class="sobretitulo">SOBRE A LOJA</p>
+        <h2>Compra simples e transparente</h2>
+        <p>Esta é uma loja fictícia desenvolvida para fins educacionais. Os produtos, preços e condições são exemplos e não representam uma oferta comercial real.</p>
+      </div>
+      <button id="btnInformacoes" class="botao botao-contorno" type="button">Ocultar informações</button>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <div class="container rodape-conteudo">
+      <div>
+        <a class="marca marca-rodape" href="#inicio">Tech<span class="marca-destaque">Store</span></a>
+        <p>Tecnologia para todos.</p>
+      </div>
+      <div class="identificacao">
+        <strong>Trabalho Final — Programação para a Web Front-End</strong>
+        <span>Aluno: [SEU NOME] | IFPI</span>
+        <span>Projeto acadêmico desenvolvido com HTML, CSS e JavaScript.</span>
+      </div>
+      <button id="btnLimparTudo" class="botao botao-secundario" type="button">Limpar todos os campos</button>
+    </div>
+  </footer>
+</body>
+</html>
